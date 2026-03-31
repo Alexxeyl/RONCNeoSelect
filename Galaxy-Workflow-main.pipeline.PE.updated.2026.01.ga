@@ -1,0 +1,2973 @@
+{
+    "a_galaxy_workflow": "true",
+    "annotation": "",
+    "format-version": "0.1",
+    "name": "main.pipeline.PE",
+    "steps": {
+        "0": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 0,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Sample name"
+                }
+            ],
+            "label": "Sample name",
+            "name": "Input parameter",
+            "outputs": [],
+            "position": {
+                "bottom": 158.9166717529297,
+                "height": 61.80000305175781,
+                "left": 589,
+                "right": 789,
+                "top": 97.11666870117188,
+                "width": 200,
+                "x": 589,
+                "y": 97.11666870117188
+            },
+            "tool_id": null,
+            "tool_state": "{\"parameter_type\": \"text\", \"optional\": false}",
+            "tool_version": null,
+            "type": "parameter_input",
+            "uuid": "a56a4837-54fe-46b4-bfb5-005bc3a79f17",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "output",
+                    "uuid": "48332c00-0407-418f-8be9-6444b499127c"
+                }
+            ]
+        },
+        "1": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 1,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Tumor exome 1"
+                }
+            ],
+            "label": "Tumor exome 1",
+            "name": "Input dataset",
+            "outputs": [],
+            "position": {
+                "bottom": 508.31666564941406,
+                "height": 61.80000305175781,
+                "left": 692.9000244140625,
+                "right": 892.9000244140625,
+                "top": 446.51666259765625,
+                "width": 200,
+                "x": 692.9000244140625,
+                "y": 446.51666259765625
+            },
+            "tool_id": null,
+            "tool_state": "{\"optional\": false}",
+            "tool_version": null,
+            "type": "data_input",
+            "uuid": "84539f26-742b-4c9a-ba8a-3cc45d61e49c",
+            "workflow_outputs": []
+        },
+        "2": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 2,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Tumor exome 2"
+                }
+            ],
+            "label": "Tumor exome 2",
+            "name": "Input dataset",
+            "outputs": [],
+            "position": {
+                "bottom": 610.4167022705078,
+                "height": 61.80000305175781,
+                "left": 736.9500122070312,
+                "right": 936.9500122070312,
+                "top": 548.61669921875,
+                "width": 200,
+                "x": 736.9500122070312,
+                "y": 548.61669921875
+            },
+            "tool_id": null,
+            "tool_state": "{\"optional\": false}",
+            "tool_version": null,
+            "type": "data_input",
+            "uuid": "6a378f89-fa77-4294-965f-0de125082e1b",
+            "workflow_outputs": []
+        },
+        "3": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 3,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Normal exome 1"
+                }
+            ],
+            "label": "Normal exome 1",
+            "name": "Input dataset",
+            "outputs": [],
+            "position": {
+                "bottom": 854.5000152587891,
+                "height": 61.80000305175781,
+                "left": 810.7833251953125,
+                "right": 1010.7833251953125,
+                "top": 792.7000122070312,
+                "width": 200,
+                "x": 810.7833251953125,
+                "y": 792.7000122070312
+            },
+            "tool_id": null,
+            "tool_state": "{\"optional\": false}",
+            "tool_version": null,
+            "type": "data_input",
+            "uuid": "34fb1539-f9fd-453f-8309-2c6b0506d8c3",
+            "workflow_outputs": []
+        },
+        "4": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 4,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Normal exome 2"
+                }
+            ],
+            "label": "Normal exome 2",
+            "name": "Input dataset",
+            "outputs": [],
+            "position": {
+                "bottom": 958.5833129882812,
+                "height": 61.79998779296875,
+                "left": 851,
+                "right": 1051,
+                "top": 896.7833251953125,
+                "width": 200,
+                "x": 851,
+                "y": 896.7833251953125
+            },
+            "tool_id": null,
+            "tool_state": "{\"optional\": false}",
+            "tool_version": null,
+            "type": "data_input",
+            "uuid": "1470ebc6-d211-4cc3-af2f-c2bdaa562635",
+            "workflow_outputs": []
+        },
+        "5": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 5,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Tumor transcriptome 1"
+                }
+            ],
+            "label": "Tumor transcriptome 1",
+            "name": "Input dataset",
+            "outputs": [],
+            "position": {
+                "bottom": 1200.8500366210938,
+                "height": 82.20001220703125,
+                "left": 988.9166870117188,
+                "right": 1188.9166870117188,
+                "top": 1118.6500244140625,
+                "width": 200,
+                "x": 988.9166870117188,
+                "y": 1118.6500244140625
+            },
+            "tool_id": null,
+            "tool_state": "{\"optional\": false}",
+            "tool_version": null,
+            "type": "data_input",
+            "uuid": "3bd567a0-18f4-4d5c-9963-b7bc85d91cbd",
+            "workflow_outputs": []
+        },
+        "6": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 6,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Tumor transcriptome 2"
+                }
+            ],
+            "label": "Tumor transcriptome 2",
+            "name": "Input dataset",
+            "outputs": [],
+            "position": {
+                "bottom": 1308.7833862304688,
+                "height": 82.20001220703125,
+                "left": 1035.11669921875,
+                "right": 1235.11669921875,
+                "top": 1226.5833740234375,
+                "width": 200,
+                "x": 1035.11669921875,
+                "y": 1226.5833740234375
+            },
+            "tool_id": null,
+            "tool_state": "{\"optional\": false}",
+            "tool_version": null,
+            "type": "data_input",
+            "uuid": "114d3762-0c36-4d77-8b02-93709d9326da",
+            "workflow_outputs": []
+        },
+        "7": {
+            "annotation": "",
+            "content_id": null,
+            "errors": null,
+            "id": 7,
+            "input_connections": {},
+            "inputs": [
+                {
+                    "description": "",
+                    "name": "Number of threads"
+                }
+            ],
+            "label": "Number of threads",
+            "name": "Input parameter",
+            "outputs": [],
+            "position": {
+                "bottom": 1502.3833465576172,
+                "height": 82.19999694824219,
+                "left": 1127.550048828125,
+                "right": 1327.550048828125,
+                "top": 1420.183349609375,
+                "width": 200,
+                "x": 1127.550048828125,
+                "y": 1420.183349609375
+            },
+            "tool_id": null,
+            "tool_state": "{\"default\": \"4\", \"parameter_type\": \"text\", \"optional\": true}",
+            "tool_version": null,
+            "type": "parameter_input",
+            "uuid": "32a546e3-32d1-48c3-b112-8d53c31dfb16",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "output",
+                    "uuid": "03b2c8f8-0f54-4665-943c-227d68508d9b"
+                }
+            ]
+        },
+        "8": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+            "errors": null,
+            "id": 8,
+            "input_connections": {
+                "components_0|param_type|component_value": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": "Sample_tumor name",
+            "name": "Compose text parameter value",
+            "outputs": [
+                {
+                    "name": "out1",
+                    "type": "expression.json"
+                }
+            ],
+            "position": {
+                "bottom": 263.0500030517578,
+                "height": 154.40000915527344,
+                "left": 1053.5166015625,
+                "right": 1253.5166015625,
+                "top": 108.64999389648438,
+                "width": 200,
+                "x": 1053.5166015625,
+                "y": 108.64999389648438
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+            "tool_shed_repository": {
+                "changeset_revision": "e188c9826e0f",
+                "name": "compose_text_param",
+                "owner": "iuc",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"components\": [{\"__index__\": 0, \"param_type\": {\"select_param_type\": \"text\", \"__current_case__\": 0, \"component_value\": {\"__class__\": \"ConnectedValue\"}}}, {\"__index__\": 1, \"param_type\": {\"select_param_type\": \"text\", \"__current_case__\": 0, \"component_value\": \"_tumor\"}}], \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "0.1.1",
+            "type": "tool",
+            "uuid": "a888be34-0389-43ee-8652-3bfd4f9d83e8",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out1",
+                    "uuid": "ca2a7d5b-1da3-4547-a775-65e0d6a6df84"
+                }
+            ]
+        },
+        "9": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+            "errors": null,
+            "id": 9,
+            "input_connections": {
+                "components_0|param_type|component_value": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": "Sample_normal name",
+            "name": "Compose text parameter value",
+            "outputs": [
+                {
+                    "name": "out1",
+                    "type": "expression.json"
+                }
+            ],
+            "position": {
+                "bottom": 704.7333221435547,
+                "height": 154.40000915527344,
+                "left": 1163.2333984375,
+                "right": 1363.2333984375,
+                "top": 550.3333129882812,
+                "width": 200,
+                "x": 1163.2333984375,
+                "y": 550.3333129882812
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+            "tool_shed_repository": {
+                "changeset_revision": "e188c9826e0f",
+                "name": "compose_text_param",
+                "owner": "iuc",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"components\": [{\"__index__\": 0, \"param_type\": {\"select_param_type\": \"text\", \"__current_case__\": 0, \"component_value\": {\"__class__\": \"ConnectedValue\"}}}, {\"__index__\": 1, \"param_type\": {\"select_param_type\": \"text\", \"__current_case__\": 0, \"component_value\": \"_normal\"}}], \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "0.1.1",
+            "type": "tool",
+            "uuid": "def0fcd1-c9b5-4f01-a62b-a8d8753031f8",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out1",
+                    "uuid": "03173ae2-75a0-4e0e-9ec2-98f8e7cb79f9"
+                }
+            ]
+        },
+        "10": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+            "errors": null,
+            "id": 10,
+            "input_connections": {
+                "components_0|param_type|component_value": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": "Sample_transcriptome name",
+            "name": "Compose text parameter value",
+            "outputs": [
+                {
+                    "name": "out1",
+                    "type": "expression.json"
+                }
+            ],
+            "position": {
+                "bottom": 1979.866683959961,
+                "height": 154.40000915527344,
+                "left": 2825.4833984375,
+                "right": 3025.4833984375,
+                "top": 1825.4666748046875,
+                "width": 200,
+                "x": 2825.4833984375,
+                "y": 1825.4666748046875
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+            "tool_shed_repository": {
+                "changeset_revision": "e188c9826e0f",
+                "name": "compose_text_param",
+                "owner": "iuc",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"components\": [{\"__index__\": 0, \"param_type\": {\"select_param_type\": \"text\", \"__current_case__\": 0, \"component_value\": {\"__class__\": \"ConnectedValue\"}}}, {\"__index__\": 1, \"param_type\": {\"select_param_type\": \"text\", \"__current_case__\": 0, \"component_value\": \"_transcriptome\"}}], \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "0.1.1",
+            "type": "tool",
+            "uuid": "6aa03143-6561-44f4-a1d1-dd26a9080b23",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out1",
+                    "uuid": "9160344a-1ff8-4fa7-96bd-bda56efd1f5f"
+                }
+            ]
+        },
+        "11": {
+            "annotation": "performs HLA-LA typing; provide. normal expose reads",
+            "content_id": "scripts_optitype",
+            "errors": null,
+            "id": 11,
+            "input_connections": {
+                "left": {
+                    "id": 3,
+                    "output_name": "output"
+                },
+                "right": {
+                    "id": 4,
+                    "output_name": "output"
+                },
+                "sample": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_optitype",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "tsv"
+                },
+                {
+                    "name": "pdfout",
+                    "type": "pdf"
+                }
+            ],
+            "position": {
+                "bottom": 1205.6500091552734,
+                "height": 225.1999969482422,
+                "left": 1867.3333740234375,
+                "right": 2067.3333740234375,
+                "top": 980.4500122070312,
+                "width": 200,
+                "x": 1867.3333740234375,
+                "y": 980.4500122070312
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_optitype",
+            "tool_state": "{\"left\": {\"__class__\": \"ConnectedValue\"}, \"right\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0",
+            "type": "tool",
+            "uuid": "f02134e9-2720-473b-ad58-3b163978ddaa",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "d27faee8-fb8c-49eb-82cc-942e7b59a7a7"
+                },
+                {
+                    "label": null,
+                    "output_name": "pdfout",
+                    "uuid": "b3271c8e-d8d1-4f74-be39-8ef12a62c01d"
+                }
+            ]
+        },
+        "12": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_FastqToSam/2.18.2.1",
+            "errors": null,
+            "id": 12,
+            "input_connections": {
+                "input_type|fastq": {
+                    "id": 5,
+                    "output_name": "output"
+                },
+                "input_type|fastq2": {
+                    "id": 6,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": "FastqToSam tumor transcriptome",
+            "name": "FastqToSam",
+            "outputs": [
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 1509.5,
+                "height": 246,
+                "left": 1610.300048828125,
+                "right": 1810.300048828125,
+                "top": 1263.5,
+                "width": 200,
+                "x": 1610.300048828125,
+                "y": 1263.5
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_FastqToSam/2.18.2.1",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"allow_and_ignore_empty_lines\": \"false\", \"comment\": \"\", \"description\": \"\", \"input_type\": {\"input_type_selector\": \"pe\", \"__current_case__\": 1, \"fastq\": {\"__class__\": \"ConnectedValue\"}, \"fastq2\": {\"__class__\": \"ConnectedValue\"}}, \"library_name\": \"\", \"max_q\": \"93\", \"min_q\": \"0\", \"platform\": \"\", \"platform_unit\": \"\", \"predicted_insert_size\": null, \"quality_format\": \"Standard\", \"read_group_name\": \"A\", \"run_date\": \"\", \"sample_name\": \"sample-a\", \"sequencing_center\": \"\", \"strip_unpairied_mate_number\": \"false\", \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.1",
+            "type": "tool",
+            "uuid": "e5add215-c6ef-44f6-9df9-dab7ad83fa55",
+            "workflow_outputs": [
+                {
+                    "label": "FastqToSam on input dataset(s): reads as unaligned BAM",
+                    "output_name": "outFile",
+                    "uuid": "5fe4f6bc-08a7-4dc2-9edb-5cc96ad54ee0"
+                }
+            ]
+        },
+        "13": {
+            "annotation": "",
+            "content_id": "bwa_geno",
+            "errors": null,
+            "id": 13,
+            "input_connections": {
+                "left_reads": {
+                    "id": 1,
+                    "output_name": "output"
+                },
+                "right_reads": {
+                    "id": 2,
+                    "output_name": "output"
+                },
+                "sample": {
+                    "id": 0,
+                    "output_name": "output"
+                },
+                "threads": {
+                    "id": 7,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": "bwa tumor exome",
+            "name": "bwa_geno",
+            "outputs": [
+                {
+                    "name": "mapping",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 437.23333740234375,
+                "height": 204.8000030517578,
+                "left": 1588.699951171875,
+                "right": 1788.699951171875,
+                "top": 232.43333435058594,
+                "width": 200,
+                "x": 1588.699951171875,
+                "y": 232.43333435058594
+            },
+            "post_job_actions": {},
+            "tool_id": "bwa_geno",
+            "tool_state": "{\"left_reads\": {\"__class__\": \"ConnectedValue\"}, \"right_reads\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"threads\": {\"__class__\": \"ConnectedValue\"}, \"type\": \"tumor\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "0.1.0",
+            "type": "tool",
+            "uuid": "0582881d-bce8-495c-8c97-9c54b01094d6",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "mapping",
+                    "uuid": "bc4b7dd2-80e2-4c07-bf54-522aa3ef9e52"
+                }
+            ]
+        },
+        "14": {
+            "annotation": "",
+            "content_id": "bwa_geno",
+            "errors": null,
+            "id": 14,
+            "input_connections": {
+                "left_reads": {
+                    "id": 3,
+                    "output_name": "output"
+                },
+                "right_reads": {
+                    "id": 4,
+                    "output_name": "output"
+                },
+                "sample": {
+                    "id": 0,
+                    "output_name": "output"
+                },
+                "threads": {
+                    "id": 7,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": "bwa normal exome",
+            "name": "bwa_geno",
+            "outputs": [
+                {
+                    "name": "mapping",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 981.6333160400391,
+                "height": 204.8000030517578,
+                "left": 1590.800048828125,
+                "right": 1790.800048828125,
+                "top": 776.8333129882812,
+                "width": 200,
+                "x": 1590.800048828125,
+                "y": 776.8333129882812
+            },
+            "post_job_actions": {},
+            "tool_id": "bwa_geno",
+            "tool_state": "{\"left_reads\": {\"__class__\": \"ConnectedValue\"}, \"right_reads\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"threads\": {\"__class__\": \"ConnectedValue\"}, \"type\": \"normal\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "0.1.0",
+            "type": "tool",
+            "uuid": "28ff5adb-70b7-413a-b7d6-bd90ead3fe10",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "mapping",
+                    "uuid": "5127fed6-dbdb-4959-82d5-bd6f58b0be5b"
+                }
+            ]
+        },
+        "15": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_FastqToSam/2.18.2.1",
+            "errors": null,
+            "id": 15,
+            "input_connections": {
+                "input_type|fastq": {
+                    "id": 1,
+                    "output_name": "output"
+                },
+                "input_type|fastq2": {
+                    "id": 2,
+                    "output_name": "output"
+                },
+                "read_group_name": {
+                    "id": 8,
+                    "output_name": "out1"
+                },
+                "sample_name": {
+                    "id": 8,
+                    "output_name": "out1"
+                }
+            },
+            "inputs": [],
+            "label": "FastqToSam tumor exome",
+            "name": "FastqToSam",
+            "outputs": [
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 226.79998779296875,
+                "height": 306.79998779296875,
+                "left": 1587.0833740234375,
+                "right": 1787.0833740234375,
+                "top": -80,
+                "width": 200,
+                "x": 1587.0833740234375,
+                "y": -80
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_FastqToSam/2.18.2.1",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"allow_and_ignore_empty_lines\": \"false\", \"comment\": \"\", \"description\": \"\", \"input_type\": {\"input_type_selector\": \"pe\", \"__current_case__\": 1, \"fastq\": {\"__class__\": \"ConnectedValue\"}, \"fastq2\": {\"__class__\": \"ConnectedValue\"}}, \"library_name\": \"LIB1\", \"max_q\": \"93\", \"min_q\": \"0\", \"platform\": \"ILLUMINA\", \"platform_unit\": \"UNIT1\", \"predicted_insert_size\": \"0\", \"quality_format\": \"Standard\", \"read_group_name\": {\"__class__\": \"ConnectedValue\"}, \"run_date\": \"\", \"sample_name\": {\"__class__\": \"ConnectedValue\"}, \"sequencing_center\": \"\", \"strip_unpairied_mate_number\": \"false\", \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.1",
+            "type": "tool",
+            "uuid": "398a4ab7-8ee9-4a42-872a-c3ac1112d133",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "outFile",
+                    "uuid": "7a2f6008-ae3c-4889-8ffc-c23460858c56"
+                }
+            ]
+        },
+        "16": {
+            "annotation": "",
+            "content_id": "star_geno",
+            "errors": null,
+            "id": 16,
+            "input_connections": {
+                "read_group": {
+                    "id": 8,
+                    "output_name": "out1"
+                },
+                "reads1": {
+                    "id": 5,
+                    "output_name": "output"
+                },
+                "reads2": {
+                    "id": 6,
+                    "output_name": "output"
+                },
+                "threads": {
+                    "id": 7,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": "star_geno tumor transcriptome",
+            "name": "star_geno",
+            "outputs": [
+                {
+                    "name": "mapping",
+                    "type": "bam"
+                },
+                {
+                    "name": "junctions",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1836.6499633789062,
+                "height": 316.79998779296875,
+                "left": 1612.6500244140625,
+                "right": 1812.6500244140625,
+                "top": 1519.8499755859375,
+                "width": 200,
+                "x": 1612.6500244140625,
+                "y": 1519.8499755859375
+            },
+            "post_job_actions": {},
+            "tool_id": "star_geno",
+            "tool_state": "{\"read_group\": {\"__class__\": \"ConnectedValue\"}, \"reads1\": {\"__class__\": \"ConnectedValue\"}, \"reads2\": {\"__class__\": \"ConnectedValue\"}, \"threads\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "0.1.1",
+            "type": "tool",
+            "uuid": "108e0732-56b0-4cdf-8ae6-8864abecf800",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "mapping",
+                    "uuid": "c135d76a-57ec-4bf9-85c2-50d994e892fc"
+                },
+                {
+                    "label": null,
+                    "output_name": "junctions",
+                    "uuid": "d582e13f-ac6e-409a-a726-f59f36a06d34"
+                }
+            ]
+        },
+        "17": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_FastqToSam/2.18.2.1",
+            "errors": null,
+            "id": 17,
+            "input_connections": {
+                "input_type|fastq": {
+                    "id": 3,
+                    "output_name": "output"
+                },
+                "input_type|fastq2": {
+                    "id": 4,
+                    "output_name": "output"
+                },
+                "read_group_name": {
+                    "id": 9,
+                    "output_name": "out1"
+                },
+                "sample_name": {
+                    "id": 9,
+                    "output_name": "out1"
+                }
+            },
+            "inputs": [],
+            "label": "FastqToSam normal exome",
+            "name": "FastqToSam",
+            "outputs": [
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 766.1666564941406,
+                "height": 306.79998779296875,
+                "left": 1587.449951171875,
+                "right": 1787.449951171875,
+                "top": 459.3666687011719,
+                "width": 200,
+                "x": 1587.449951171875,
+                "y": 459.3666687011719
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_FastqToSam/2.18.2.1",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"allow_and_ignore_empty_lines\": \"false\", \"comment\": \"\", \"description\": \"\", \"input_type\": {\"input_type_selector\": \"pe\", \"__current_case__\": 1, \"fastq\": {\"__class__\": \"ConnectedValue\"}, \"fastq2\": {\"__class__\": \"ConnectedValue\"}}, \"library_name\": \"LIB1\", \"max_q\": \"93\", \"min_q\": \"0\", \"platform\": \"ILLUMINA\", \"platform_unit\": \"UNIT1\", \"predicted_insert_size\": \"0\", \"quality_format\": \"Standard\", \"read_group_name\": {\"__class__\": \"ConnectedValue\"}, \"run_date\": \"\", \"sample_name\": {\"__class__\": \"ConnectedValue\"}, \"sequencing_center\": \"\", \"strip_unpairied_mate_number\": \"false\", \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.1",
+            "type": "tool",
+            "uuid": "0685520c-58ee-4c04-8c58-879a2c71e5dd",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "outFile",
+                    "uuid": "237f48f9-fcb3-4003-ad0a-ec2e45702e35"
+                }
+            ]
+        },
+        "18": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MergeBamAlignment/2.18.2.1",
+            "errors": null,
+            "id": 18,
+            "input_connections": {
+                "aligned_or_read1_and_read2|aligned_bams_0|aligned_bam": {
+                    "id": 13,
+                    "output_name": "mapping"
+                },
+                "unmapped_bam": {
+                    "id": 15,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "MergeBamAlignment tumor exome all reads and mapped reads",
+            "name": "MergeBamAlignment",
+            "outputs": [
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 572.9000244140625,
+                "height": 307.20001220703125,
+                "left": 1863.800048828125,
+                "right": 2063.800048828125,
+                "top": 265.70001220703125,
+                "width": 200,
+                "x": 1863.800048828125,
+                "y": 265.70001220703125
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MergeBamAlignment/2.18.2.1",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"add_mate_cigar\": \"true\", \"aligned_or_read1_and_read2\": {\"aligned_or_read1_and_read2_selector\": \"paired_one_file\", \"__current_case__\": 0, \"aligned_bams\": [{\"__index__\": 0, \"aligned_bam\": {\"__class__\": \"ConnectedValue\"}}]}, \"aligned_reads_only\": \"false\", \"aligner_proper_pair_flags\": \"false\", \"attributes_to_remove\": [], \"attributes_to_retain\": [], \"clip_adapters\": \"true\", \"clip_overlapping_reads\": \"true\", \"include_secondary_alignments\": \"true\", \"is_bisulfite_sequence\": \"false\", \"max_insertions_or_deletions\": \"1\", \"orientations\": null, \"primary_alignment_strategy\": \"BestMapq\", \"read1_trim\": \"0\", \"read2_trim\": \"0\", \"reference_source\": {\"reference_source_selector\": \"cached\", \"__current_case__\": 0, \"ref_file\": \"hg38.analysisSet.fa\"}, \"unmapped_bam\": {\"__class__\": \"ConnectedValue\"}, \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.1",
+            "type": "tool",
+            "uuid": "42830113-9491-4754-b599-f505e72dc3e2",
+            "workflow_outputs": [
+                {
+                    "label": "MergeBamAlignment on input dataset(s): BAM with merged alignments",
+                    "output_name": "outFile",
+                    "uuid": "0958d40c-674b-4153-ad9e-08a89fdec459"
+                }
+            ]
+        },
+        "19": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MergeBamAlignment/2.18.2.1",
+            "errors": null,
+            "id": 19,
+            "input_connections": {
+                "aligned_or_read1_and_read2|aligned_bams_0|aligned_bam": {
+                    "id": 16,
+                    "output_name": "mapping"
+                },
+                "unmapped_bam": {
+                    "id": 12,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "MergeBamAlignment  tumor transcriptome",
+            "name": "MergeBamAlignment",
+            "outputs": [
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 1690.5833129882812,
+                "height": 286.79998779296875,
+                "left": 1874.550048828125,
+                "right": 2074.550048828125,
+                "top": 1403.7833251953125,
+                "width": 200,
+                "x": 1874.550048828125,
+                "y": 1403.7833251953125
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MergeBamAlignment/2.18.2.1",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"add_mate_cigar\": \"true\", \"aligned_or_read1_and_read2\": {\"aligned_or_read1_and_read2_selector\": \"paired_one_file\", \"__current_case__\": 0, \"aligned_bams\": [{\"__index__\": 0, \"aligned_bam\": {\"__class__\": \"ConnectedValue\"}}]}, \"aligned_reads_only\": \"false\", \"aligner_proper_pair_flags\": \"false\", \"attributes_to_remove\": [], \"attributes_to_retain\": [], \"clip_adapters\": \"true\", \"clip_overlapping_reads\": \"true\", \"include_secondary_alignments\": \"true\", \"is_bisulfite_sequence\": \"false\", \"max_insertions_or_deletions\": \"1\", \"orientations\": null, \"primary_alignment_strategy\": \"BestMapq\", \"read1_trim\": \"0\", \"read2_trim\": \"0\", \"reference_source\": {\"reference_source_selector\": \"cached\", \"__current_case__\": 0, \"ref_file\": \"hg38.analysisSet.fa\"}, \"unmapped_bam\": {\"__class__\": \"ConnectedValue\"}, \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.1",
+            "type": "tool",
+            "uuid": "c3e49336-8cc0-4a68-a1f2-def76b84eda4",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "outFile",
+                    "uuid": "925141ae-f7ce-4e03-adef-4fe8df0b47e0"
+                }
+            ]
+        },
+        "20": {
+            "annotation": "",
+            "content_id": "star_fusion",
+            "errors": null,
+            "id": 20,
+            "input_connections": {
+                "junctions": {
+                    "id": 16,
+                    "output_name": "junctions"
+                },
+                "sample": {
+                    "id": 0,
+                    "output_name": "output"
+                },
+                "threads": {
+                    "id": 7,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "star_fusion",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1864.61669921875,
+                "height": 154,
+                "left": 1888.816650390625,
+                "right": 2088.816650390625,
+                "top": 1710.61669921875,
+                "width": 200,
+                "x": 1888.816650390625,
+                "y": 1710.61669921875
+            },
+            "post_job_actions": {},
+            "tool_id": "star_fusion",
+            "tool_state": "{\"junctions\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"threads\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "0.1.1",
+            "type": "tool",
+            "uuid": "d8e79989-b58b-4b40-9d54-05a117d3780a",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "4089d8b3-37fa-4af9-8a7c-6f3e75594611"
+                }
+            ]
+        },
+        "21": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MergeBamAlignment/2.18.2.1",
+            "errors": null,
+            "id": 21,
+            "input_connections": {
+                "aligned_or_read1_and_read2|aligned_bams_0|aligned_bam": {
+                    "id": 14,
+                    "output_name": "mapping"
+                },
+                "unmapped_bam": {
+                    "id": 17,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "MergeBamAlignment normal exome all reads and mapped reads",
+            "name": "MergeBamAlignment",
+            "outputs": [
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 952.0166625976562,
+                "height": 307.20001220703125,
+                "left": 1861.5,
+                "right": 2061.5,
+                "top": 644.816650390625,
+                "width": 200,
+                "x": 1861.5,
+                "y": 644.816650390625
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MergeBamAlignment/2.18.2.1",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"add_mate_cigar\": \"true\", \"aligned_or_read1_and_read2\": {\"aligned_or_read1_and_read2_selector\": \"paired_one_file\", \"__current_case__\": 0, \"aligned_bams\": [{\"__index__\": 0, \"aligned_bam\": {\"__class__\": \"ConnectedValue\"}}]}, \"aligned_reads_only\": \"false\", \"aligner_proper_pair_flags\": \"false\", \"attributes_to_remove\": [], \"attributes_to_retain\": [], \"clip_adapters\": \"true\", \"clip_overlapping_reads\": \"true\", \"include_secondary_alignments\": \"true\", \"is_bisulfite_sequence\": \"false\", \"max_insertions_or_deletions\": \"1\", \"orientations\": null, \"primary_alignment_strategy\": \"BestMapq\", \"read1_trim\": \"0\", \"read2_trim\": \"0\", \"reference_source\": {\"reference_source_selector\": \"cached\", \"__current_case__\": 0, \"ref_file\": \"hg38.analysisSet.fa\"}, \"unmapped_bam\": {\"__class__\": \"ConnectedValue\"}, \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.1",
+            "type": "tool",
+            "uuid": "c3309bf0-a7d6-4ea6-aa42-aa907c532699",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "outFile",
+                    "uuid": "ef01e2ff-b928-4154-b4b1-8a476ee17761"
+                }
+            ]
+        },
+        "22": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+            "errors": null,
+            "id": 22,
+            "input_connections": {
+                "inputFile": {
+                    "id": 18,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "MarkDuplicates tumor exome",
+            "name": "MarkDuplicates",
+            "outputs": [
+                {
+                    "name": "metrics_file",
+                    "type": "txt"
+                },
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 675.8666687011719,
+                "height": 246,
+                "left": 2335.066650390625,
+                "right": 2535.066650390625,
+                "top": 429.8666687011719,
+                "width": 200,
+                "x": 2335.066650390625,
+                "y": 429.8666687011719
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"assume_sorted\": \"true\", \"barcode_tag\": \"\", \"comments\": [], \"duplicate_scoring_strategy\": \"SUM_OF_BASE_QUALITIES\", \"inputFile\": {\"__class__\": \"ConnectedValue\"}, \"optical_duplicate_pixel_distance\": \"100\", \"read_name_regex\": \"\", \"remove_duplicates\": \"false\", \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.2",
+            "type": "tool",
+            "uuid": "af793550-ae42-4cf8-8a68-67a3751d5b50",
+            "workflow_outputs": [
+                {
+                    "label": "MarkDuplicates on input dataset(s): MarkDuplicates BAM output",
+                    "output_name": "outFile",
+                    "uuid": "38542280-2d41-40d4-8b0b-92634ecf4e68"
+                },
+                {
+                    "label": null,
+                    "output_name": "metrics_file",
+                    "uuid": "3a62e11f-6a36-4051-bd23-f32ffb73f477"
+                }
+            ]
+        },
+        "23": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_AddOrReplaceReadGroups/2.18.2.1",
+            "errors": null,
+            "id": 23,
+            "input_connections": {
+                "inputFile": {
+                    "id": 19,
+                    "output_name": "outFile"
+                },
+                "read_group_id_conditional|ID": {
+                    "id": 8,
+                    "output_name": "out1"
+                },
+                "read_group_sm_conditional|SM": {
+                    "id": 8,
+                    "output_name": "out1"
+                }
+            },
+            "inputs": [],
+            "label": "AddOrReplaceReadGroup  tumor transcriptome",
+            "name": "AddOrReplaceReadGroups",
+            "outputs": [
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 1902.5499877929688,
+                "height": 317.20001220703125,
+                "left": 2125.89990234375,
+                "right": 2325.89990234375,
+                "top": 1585.3499755859375,
+                "width": 200,
+                "x": 2125.89990234375,
+                "y": 1585.3499755859375
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_AddOrReplaceReadGroups/2.18.2.1",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"CN\": \"\", \"DS\": \"\", \"DT\": \"\", \"PI\": null, \"PL\": \"ILLUMINA\", \"PU\": \"run\", \"inputFile\": {\"__class__\": \"ConnectedValue\"}, \"read_group_id_conditional\": {\"do_auto_name\": \"false\", \"__current_case__\": 1, \"ID\": {\"__class__\": \"ConnectedValue\"}}, \"read_group_lb_conditional\": {\"do_auto_name\": \"false\", \"__current_case__\": 1, \"LB\": \"LIB1\"}, \"read_group_sm_conditional\": {\"do_auto_name\": \"false\", \"__current_case__\": 1, \"SM\": {\"__class__\": \"ConnectedValue\"}}, \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.1",
+            "type": "tool",
+            "uuid": "a8faf3c0-d676-43e5-8358-12832657457e",
+            "workflow_outputs": [
+                {
+                    "label": "AddOrReplaceReadGroups on input dataset(s): BAM with replaced/modified readgroups",
+                    "output_name": "outFile",
+                    "uuid": "16cc5cae-f593-4dd4-97b7-3e7208f76b2b"
+                }
+            ]
+        },
+        "24": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+            "errors": null,
+            "id": 24,
+            "input_connections": {
+                "inputFile": {
+                    "id": 21,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "MarkDuplicates normal exome",
+            "name": "MarkDuplicates",
+            "outputs": [
+                {
+                    "name": "metrics_file",
+                    "type": "txt"
+                },
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 1060.2166748046875,
+                "height": 246,
+                "left": 2343.64990234375,
+                "right": 2543.64990234375,
+                "top": 814.2166748046875,
+                "width": 200,
+                "x": 2343.64990234375,
+                "y": 814.2166748046875
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"assume_sorted\": \"true\", \"barcode_tag\": \"\", \"comments\": [], \"duplicate_scoring_strategy\": \"SUM_OF_BASE_QUALITIES\", \"inputFile\": {\"__class__\": \"ConnectedValue\"}, \"optical_duplicate_pixel_distance\": \"100\", \"read_name_regex\": \"\", \"remove_duplicates\": \"false\", \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.2",
+            "type": "tool",
+            "uuid": "a169c696-4cd9-4b54-a0c5-129070d456a4",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "outFile",
+                    "uuid": "f031fe45-07b2-440c-8253-7784a548034c"
+                },
+                {
+                    "label": null,
+                    "output_name": "metrics_file",
+                    "uuid": "9488c8c4-48c8-4ba7-83a2-472386385148"
+                }
+            ]
+        },
+        "25": {
+            "annotation": "",
+            "content_id": "gatk4_BaseRecalibrator",
+            "errors": null,
+            "id": 25,
+            "input_connections": {
+                "bam": {
+                    "id": 22,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_BaseRecalibrator tumor exome",
+            "name": "gatk4_BaseRecalibrator",
+            "outputs": [
+                {
+                    "name": "recal_table",
+                    "type": "txt"
+                }
+            ],
+            "position": {
+                "bottom": 686.3333129882812,
+                "height": 134,
+                "left": 2587.066650390625,
+                "right": 2787.066650390625,
+                "top": 552.3333129882812,
+                "width": 200,
+                "x": 2587.066650390625,
+                "y": 552.3333129882812
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_BaseRecalibrator",
+            "tool_state": "{\"bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "181f8a85-49d6-4b02-839c-2257eba9a343",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "recal_table",
+                    "uuid": "31abb85b-f399-4bae-a569-188f4a5f99aa"
+                }
+            ]
+        },
+        "26": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+            "errors": null,
+            "id": 26,
+            "input_connections": {
+                "inputFile": {
+                    "id": 23,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "MarkDuplicates  tumor transcriptome",
+            "name": "MarkDuplicates",
+            "outputs": [
+                {
+                    "name": "metrics_file",
+                    "type": "txt"
+                },
+                {
+                    "name": "outFile",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 2041.316650390625,
+                "height": 246,
+                "left": 2362.35009765625,
+                "right": 2562.35009765625,
+                "top": 1795.316650390625,
+                "width": 200,
+                "x": 2362.35009765625,
+                "y": 1795.316650390625
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+            "tool_shed_repository": {
+                "changeset_revision": "a1f0b3f4b781",
+                "name": "picard",
+                "owner": "devteam",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"assume_sorted\": \"true\", \"barcode_tag\": \"\", \"comments\": [], \"duplicate_scoring_strategy\": \"SUM_OF_BASE_QUALITIES\", \"inputFile\": {\"__class__\": \"ConnectedValue\"}, \"optical_duplicate_pixel_distance\": \"100\", \"read_name_regex\": \"\", \"remove_duplicates\": \"false\", \"validation_stringency\": \"LENIENT\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.18.2.2",
+            "type": "tool",
+            "uuid": "b98a617d-8a9e-4801-b994-f83147f30e68",
+            "workflow_outputs": [
+                {
+                    "label": "MarkDuplicates on input dataset(s): MarkDuplicate metrics",
+                    "output_name": "metrics_file",
+                    "uuid": "988a7646-b0bc-4c98-804a-96f9a286451f"
+                },
+                {
+                    "label": null,
+                    "output_name": "outFile",
+                    "uuid": "68905e63-4be1-45a1-95a1-97dd4e5183fd"
+                }
+            ]
+        },
+        "27": {
+            "annotation": "",
+            "content_id": "gatk4_BaseRecalibrator",
+            "errors": null,
+            "id": 27,
+            "input_connections": {
+                "bam": {
+                    "id": 24,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_BaseRecalibarator normal exome",
+            "name": "gatk4_BaseRecalibrator",
+            "outputs": [
+                {
+                    "name": "recal_table",
+                    "type": "txt"
+                }
+            ],
+            "position": {
+                "bottom": 1067.5499877929688,
+                "height": 134,
+                "left": 2589.833251953125,
+                "right": 2789.833251953125,
+                "top": 933.5499877929688,
+                "width": 200,
+                "x": 2589.833251953125,
+                "y": 933.5499877929688
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_BaseRecalibrator",
+            "tool_state": "{\"bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "6cba0609-df70-48e5-9d3c-d5a1a21968e8",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "recal_table",
+                    "uuid": "6e15e123-0540-45d2-8e48-c6412f5dfbfa"
+                }
+            ]
+        },
+        "28": {
+            "annotation": "",
+            "content_id": "gatk4_ApplyBQSR",
+            "errors": null,
+            "id": 28,
+            "input_connections": {
+                "bam": {
+                    "id": 22,
+                    "output_name": "outFile"
+                },
+                "name": {
+                    "id": 8,
+                    "output_name": "out1"
+                },
+                "table": {
+                    "id": 25,
+                    "output_name": "recal_table"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_ApplyBQSR tumor exome",
+            "name": "gatk4_ApplyBQSR",
+            "outputs": [
+                {
+                    "name": "recal_bam",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 802.8999938964844,
+                "height": 276.3999938964844,
+                "left": 2827.699951171875,
+                "right": 3027.699951171875,
+                "top": 526.5,
+                "width": 200,
+                "x": 2827.699951171875,
+                "y": 526.5
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_ApplyBQSR",
+            "tool_state": "{\"bam\": {\"__class__\": \"ConnectedValue\"}, \"name\": {\"__class__\": \"ConnectedValue\"}, \"table\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.01",
+            "type": "tool",
+            "uuid": "04d2bdbb-a6a9-49aa-aa61-71813c844064",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "recal_bam",
+                    "uuid": "fd6bb0de-e210-4b8e-ab9d-170cdb1925ab"
+                },
+                {
+                    "label": null,
+                    "output_name": "recal_bai",
+                    "uuid": "5065eb4e-2c1d-419a-aa28-e679f56cd014"
+                }
+            ]
+        },
+        "29": {
+            "annotation": "",
+            "content_id": "gatk4_SplitNCigarReads",
+            "errors": null,
+            "id": 29,
+            "input_connections": {
+                "bam": {
+                    "id": 26,
+                    "output_name": "outFile"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_SplitNCigarReads  tumor transcriptome",
+            "name": "gatk4_SplitNCigarReads",
+            "outputs": [
+                {
+                    "name": "out_bam",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 2110.5833129882812,
+                "height": 174.79998779296875,
+                "left": 2598.066650390625,
+                "right": 2798.066650390625,
+                "top": 1935.7833251953125,
+                "width": 200,
+                "x": 2598.066650390625,
+                "y": 1935.7833251953125
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_SplitNCigarReads",
+            "tool_state": "{\"bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0",
+            "type": "tool",
+            "uuid": "5793228c-ba92-4f2e-a098-1d9613947539",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out_bam",
+                    "uuid": "2afa64e8-6940-4eb0-afc8-7c83ae9dd0fb"
+                },
+                {
+                    "label": null,
+                    "output_name": "out_bai",
+                    "uuid": "17c7b895-0ec8-4518-b5e6-9a6c5ca49ceb"
+                }
+            ]
+        },
+        "30": {
+            "annotation": "",
+            "content_id": "gatk4_ApplyBQSR",
+            "errors": null,
+            "id": 30,
+            "input_connections": {
+                "bam": {
+                    "id": 24,
+                    "output_name": "outFile"
+                },
+                "name": {
+                    "id": 9,
+                    "output_name": "out1"
+                },
+                "table": {
+                    "id": 27,
+                    "output_name": "recal_table"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_ApplyBQSR normal exome",
+            "name": "gatk4_ApplyBQSR",
+            "outputs": [
+                {
+                    "name": "recal_bam",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 1180.8333435058594,
+                "height": 276.3999938964844,
+                "left": 2827.11669921875,
+                "right": 3027.11669921875,
+                "top": 904.433349609375,
+                "width": 200,
+                "x": 2827.11669921875,
+                "y": 904.433349609375
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_ApplyBQSR",
+            "tool_state": "{\"bam\": {\"__class__\": \"ConnectedValue\"}, \"name\": {\"__class__\": \"ConnectedValue\"}, \"table\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.01",
+            "type": "tool",
+            "uuid": "f824dc88-a6f9-45fc-ac51-5b571d6a1a7e",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "recal_bam",
+                    "uuid": "b2789992-c342-4960-bc9c-7d58a8c3c7ee"
+                },
+                {
+                    "label": null,
+                    "output_name": "recal_bai",
+                    "uuid": "ab3c329e-7d7d-41b5-b724-b2df9b7e417b"
+                }
+            ]
+        },
+        "31": {
+            "annotation": "",
+            "content_id": "gatk4_GetPileupSummaries",
+            "errors": null,
+            "id": 31,
+            "input_connections": {
+                "bam": {
+                    "id": 28,
+                    "output_name": "recal_bam"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_GetPileupSummaries tumor exome",
+            "name": "gatk4_GetPileupSummaries",
+            "outputs": [
+                {
+                    "name": "pileups_table",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 723.13330078125,
+                "height": 134,
+                "left": 3364.36669921875,
+                "right": 3564.36669921875,
+                "top": 589.13330078125,
+                "width": 200,
+                "x": 3364.36669921875,
+                "y": 589.13330078125
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_GetPileupSummaries",
+            "tool_state": "{\"bai\": {\"__class__\": \"ConnectedValue\"}, \"bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "a68beba4-270c-42b8-b77a-89851149eca2",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "pileups_table",
+                    "uuid": "7dc1cc97-a10b-478c-9a6a-5e3264d403ce"
+                }
+            ]
+        },
+        "32": {
+            "annotation": "",
+            "content_id": "scripts_CollectHsMetrics",
+            "errors": null,
+            "id": 32,
+            "input_connections": {
+                "bam": {
+                    "id": 28,
+                    "output_name": "recal_bam"
+                },
+                "sampleName": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [
+                {
+                    "description": "runtime parameter for tool scripts_CollectHsMetrics",
+                    "name": "bam"
+                }
+            ],
+            "label": "Coverage-tumor",
+            "name": "scripts_CollectHsMetrics",
+            "outputs": [
+                {
+                    "name": "coverage",
+                    "type": "txt"
+                }
+            ],
+            "position": {
+                "bottom": 372.1000061035156,
+                "height": 123.60000610351562,
+                "left": 3947,
+                "right": 4147,
+                "top": 248.5,
+                "width": 200,
+                "x": 3947,
+                "y": 248.5
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_CollectHsMetrics",
+            "tool_state": "{\"bam\": {\"__class__\": \"RuntimeValue\"}, \"sampleName\": {\"__class__\": \"ConnectedValue\"}, \"sampleType\": \"tumor\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0",
+            "type": "tool",
+            "uuid": "6af85bd2-05ff-4e56-ad92-85626de62237",
+            "workflow_outputs": [
+                {
+                    "label": "  coverage",
+                    "output_name": "coverage",
+                    "uuid": "c329c9d3-cc6b-4f19-a0f3-15a350d16003"
+                }
+            ]
+        },
+        "33": {
+            "annotation": "",
+            "content_id": "gatk4_BaseRecalibrator",
+            "errors": null,
+            "id": 33,
+            "input_connections": {
+                "bam": {
+                    "id": 29,
+                    "output_name": "out_bam"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_BaseRecalibrator  tumor transcriptome",
+            "name": "gatk4_BaseRecalibrator",
+            "outputs": [
+                {
+                    "name": "recal_table",
+                    "type": "txt"
+                }
+            ],
+            "position": {
+                "bottom": 2124.2333984375,
+                "height": 134,
+                "left": 2838.716552734375,
+                "right": 3038.716552734375,
+                "top": 1990.2333984375,
+                "width": 200,
+                "x": 2838.716552734375,
+                "y": 1990.2333984375
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_BaseRecalibrator",
+            "tool_state": "{\"bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "87cce668-24d9-40ad-9c9b-094be9cbf3ec",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "recal_table",
+                    "uuid": "e9ab8349-e9f4-4a97-9e6c-f399e8090c7d"
+                }
+            ]
+        },
+        "34": {
+            "annotation": "",
+            "content_id": "scripts_sequenza",
+            "errors": null,
+            "id": 34,
+            "input_connections": {
+                "normal": {
+                    "id": 30,
+                    "output_name": "recal_bam"
+                },
+                "sample": {
+                    "id": 0,
+                    "output_name": "output"
+                },
+                "threads": {
+                    "id": 7,
+                    "output_name": "output"
+                },
+                "tumor": {
+                    "id": 28,
+                    "output_name": "recal_bam"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_sequenza",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "tsv"
+                },
+                {
+                    "name": "archive_out",
+                    "type": "tgz"
+                }
+            ],
+            "position": {
+                "bottom": 579.6833190917969,
+                "height": 296.3999938964844,
+                "left": 3362.833251953125,
+                "right": 3562.833251953125,
+                "top": 283.2833251953125,
+                "width": 200,
+                "x": 3362.833251953125,
+                "y": 283.2833251953125
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_sequenza",
+            "tool_state": "{\"normal\": {\"__class__\": \"ConnectedValue\"}, \"normal_bai\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"threads\": {\"__class__\": \"ConnectedValue\"}, \"tumor\": {\"__class__\": \"ConnectedValue\"}, \"tumor_bai\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0a",
+            "type": "tool",
+            "uuid": "0db29edf-a8d8-400b-9c13-282b2a38c6c6",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "5b266be0-b2d6-4406-89ab-247b7acebfdd"
+                },
+                {
+                    "label": null,
+                    "output_name": "archive_out",
+                    "uuid": "19b71675-5ac8-40d6-84b4-1ca9ffac59f8"
+                }
+            ]
+        },
+        "35": {
+            "annotation": "",
+            "content_id": "gatk4_Mutect2",
+            "errors": null,
+            "id": 35,
+            "input_connections": {
+                "normal": {
+                    "id": 9,
+                    "output_name": "out1"
+                },
+                "normal_bam": {
+                    "id": 30,
+                    "output_name": "recal_bam"
+                },
+                "tumor_bam": {
+                    "id": 28,
+                    "output_name": "recal_bam"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "gatk4_Mutect2",
+            "outputs": [
+                {
+                    "name": "genotypes",
+                    "type": "vcf"
+                },
+                {
+                    "name": "output_idx",
+                    "type": "idx"
+                },
+                {
+                    "name": "output_stats",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1011.1666870117188,
+                "height": 276,
+                "left": 3363.949951171875,
+                "right": 3563.949951171875,
+                "top": 735.1666870117188,
+                "width": 200,
+                "x": 3363.949951171875,
+                "y": 735.1666870117188
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_Mutect2",
+            "tool_state": "{\"normal\": {\"__class__\": \"ConnectedValue\"}, \"normal_bai\": {\"__class__\": \"ConnectedValue\"}, \"normal_bam\": {\"__class__\": \"ConnectedValue\"}, \"tumor_bai\": {\"__class__\": \"ConnectedValue\"}, \"tumor_bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0",
+            "type": "tool",
+            "uuid": "fabd7ff7-62b0-4c41-b257-60901a7e1685",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "genotypes",
+                    "uuid": "20425bc8-1268-4dba-bbb0-9fa342bb1fa6"
+                },
+                {
+                    "label": null,
+                    "output_name": "output_idx",
+                    "uuid": "97735825-899d-4f3f-bf3c-8270557bcac1"
+                },
+                {
+                    "label": null,
+                    "output_name": "output_stats",
+                    "uuid": "8c25fb42-8245-4262-9c47-27f512fd5d6d"
+                }
+            ]
+        },
+        "36": {
+            "annotation": "",
+            "content_id": "gatk4_GetPileupSummaries",
+            "errors": null,
+            "id": 36,
+            "input_connections": {
+                "bam": {
+                    "id": 30,
+                    "output_name": "recal_bam"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_GetPileupSummaries normal exome",
+            "name": "gatk4_GetPileupSummaries",
+            "outputs": [
+                {
+                    "name": "pileups_table",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1148.88330078125,
+                "height": 134,
+                "left": 3364.783447265625,
+                "right": 3564.783447265625,
+                "top": 1014.88330078125,
+                "width": 200,
+                "x": 3364.783447265625,
+                "y": 1014.88330078125
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_GetPileupSummaries",
+            "tool_state": "{\"bai\": {\"__class__\": \"ConnectedValue\"}, \"bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "873470d9-33c5-4573-a6aa-6bc8599a2ecb",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "pileups_table",
+                    "uuid": "3e411961-9d37-4e78-a078-f447dd696f0b"
+                }
+            ]
+        },
+        "37": {
+            "annotation": "",
+            "content_id": "gatk4_CollectF1R2Counts",
+            "errors": null,
+            "id": 37,
+            "input_connections": {
+                "bam": {
+                    "id": 30,
+                    "output_name": "recal_bam"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "gatk4_CollectF1R2Counts",
+            "outputs": [
+                {
+                    "name": "f1r2",
+                    "type": "tgz"
+                }
+            ],
+            "position": {
+                "bottom": 1278.5000305175781,
+                "height": 113.60000610351562,
+                "left": 3365.033447265625,
+                "right": 3565.033447265625,
+                "top": 1164.9000244140625,
+                "width": 200,
+                "x": 3365.033447265625,
+                "y": 1164.9000244140625
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_CollectF1R2Counts",
+            "tool_state": "{\"bam\": {\"__class__\": \"ConnectedValue\"}, \"ref\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "7c9cc704-65dd-451f-9495-f8bd0ed768fd",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "f1r2",
+                    "uuid": "bc6ee640-c9da-42f4-858f-2e321ae896f5"
+                }
+            ]
+        },
+        "38": {
+            "annotation": "",
+            "content_id": "scripts_CollectHsMetrics",
+            "errors": null,
+            "id": 38,
+            "input_connections": {
+                "bam": {
+                    "id": 30,
+                    "output_name": "recal_bam"
+                },
+                "sampleName": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [
+                {
+                    "description": "runtime parameter for tool scripts_CollectHsMetrics",
+                    "name": "bam"
+                }
+            ],
+            "label": "Coverage-normal",
+            "name": "scripts_CollectHsMetrics",
+            "outputs": [
+                {
+                    "name": "coverage",
+                    "type": "txt"
+                }
+            ],
+            "position": {
+                "bottom": 627.6999969482422,
+                "height": 205.1999969482422,
+                "left": 3951,
+                "right": 4151,
+                "top": 422.5,
+                "width": 200,
+                "x": 3951,
+                "y": 422.5
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_CollectHsMetrics",
+            "tool_state": "{\"bam\": {\"__class__\": \"RuntimeValue\"}, \"sampleName\": {\"__class__\": \"ConnectedValue\"}, \"sampleType\": \"normal\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0",
+            "type": "tool",
+            "uuid": "626e65b6-103f-46de-9a23-44a484b06dfe",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "coverage",
+                    "uuid": "cb9a4ed0-1199-4d85-8509-ac3ec490a765"
+                }
+            ]
+        },
+        "39": {
+            "annotation": "",
+            "content_id": "gatk4_ApplyBQSR",
+            "errors": null,
+            "id": 39,
+            "input_connections": {
+                "bam": {
+                    "id": 29,
+                    "output_name": "out_bam"
+                },
+                "name": {
+                    "id": 10,
+                    "output_name": "out1"
+                },
+                "table": {
+                    "id": 33,
+                    "output_name": "recal_table"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_ApplyBQSR  tumor transcriptome",
+            "name": "gatk4_ApplyBQSR",
+            "outputs": [
+                {
+                    "name": "recal_bam",
+                    "type": "bam"
+                }
+            ],
+            "position": {
+                "bottom": 2235.9166259765625,
+                "height": 276.4000244140625,
+                "left": 3082.916748046875,
+                "right": 3282.916748046875,
+                "top": 1959.5166015625,
+                "width": 200,
+                "x": 3082.916748046875,
+                "y": 1959.5166015625
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_ApplyBQSR",
+            "tool_state": "{\"bam\": {\"__class__\": \"ConnectedValue\"}, \"name\": {\"__class__\": \"ConnectedValue\"}, \"table\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.01",
+            "type": "tool",
+            "uuid": "6b79c554-4d53-4072-b447-47f0cdeeb108",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "recal_bam",
+                    "uuid": "c7dc60f8-9f91-4a42-9b75-de1735ab9cb3"
+                },
+                {
+                    "label": null,
+                    "output_name": "recal_bai",
+                    "uuid": "298c0f57-0a5e-4ca9-896c-f0e7ab59bb9d"
+                }
+            ]
+        },
+        "40": {
+            "annotation": "",
+            "content_id": "gatk4_CalculateContamination",
+            "errors": null,
+            "id": 40,
+            "input_connections": {
+                "n_table": {
+                    "id": 36,
+                    "output_name": "pileups_table"
+                },
+                "t_table": {
+                    "id": 31,
+                    "output_name": "pileups_table"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "gatk4_CalculateContamination",
+            "outputs": [
+                {
+                    "name": "table",
+                    "type": "tsv"
+                },
+                {
+                    "name": "segments",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1093.1666870117188,
+                "height": 231.20001220703125,
+                "left": 3683.966552734375,
+                "right": 3883.966552734375,
+                "top": 861.9666748046875,
+                "width": 200,
+                "x": 3683.966552734375,
+                "y": 861.9666748046875
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_CalculateContamination",
+            "tool_state": "{\"n_table\": {\"__class__\": \"ConnectedValue\"}, \"t_table\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "6718b950-da20-473c-9e9a-77a3706e890e",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "segments",
+                    "uuid": "f4a43c21-992e-46f7-9b6b-30d27b779d96"
+                },
+                {
+                    "label": null,
+                    "output_name": "table",
+                    "uuid": "82eccc56-fd9a-4754-9516-1dd0c9a0c133"
+                }
+            ]
+        },
+        "41": {
+            "annotation": "",
+            "content_id": "gatk4_LearnReadOrientationModel",
+            "errors": null,
+            "id": 41,
+            "input_connections": {
+                "f1r2": {
+                    "id": 37,
+                    "output_name": "f1r2"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "gatk4_LearnReadOrientationModel",
+            "outputs": [
+                {
+                    "name": "artifacts",
+                    "type": "tgz"
+                }
+            ],
+            "position": {
+                "bottom": 1309.9000244140625,
+                "height": 134,
+                "left": 3685.333251953125,
+                "right": 3885.333251953125,
+                "top": 1175.9000244140625,
+                "width": 200,
+                "x": 3685.333251953125,
+                "y": 1175.9000244140625
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_LearnReadOrientationModel",
+            "tool_state": "{\"f1r2\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "a7bc6536-46ef-43ea-ac54-a55c27f0bab0",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "artifacts",
+                    "uuid": "6af34b7a-04e5-4c7d-93c5-f9be6e0f8f0a"
+                }
+            ]
+        },
+        "42": {
+            "annotation": "expression level estimation",
+            "content_id": "scripts_htseq",
+            "errors": null,
+            "id": 42,
+            "input_connections": {
+                "bam": {
+                    "id": 39,
+                    "output_name": "recal_bam"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_htseq",
+            "outputs": [
+                {
+                    "name": "out_cnt",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 2074.016647338867,
+                "height": 93.19999694824219,
+                "left": 3617.949951171875,
+                "right": 3817.949951171875,
+                "top": 1980.816650390625,
+                "width": 200,
+                "x": 3617.949951171875,
+                "y": 1980.816650390625
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_htseq",
+            "tool_state": "{\"bai\": {\"__class__\": \"ConnectedValue\"}, \"bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0a",
+            "type": "tool",
+            "uuid": "7d1f0370-ad98-4da0-97d2-51cdda579204",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out_cnt",
+                    "uuid": "13d294ca-c45a-4598-a7f8-4efbece6011a"
+                }
+            ]
+        },
+        "43": {
+            "annotation": "",
+            "content_id": "gatk4_HaplotypeCaller",
+            "errors": null,
+            "id": 43,
+            "input_connections": {
+                "bam": {
+                    "id": 39,
+                    "output_name": "recal_bam"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "gatk4_HaplotypeCaller",
+            "outputs": [
+                {
+                    "name": "out_vcf",
+                    "type": "vcf"
+                },
+                {
+                    "name": "out_idx",
+                    "type": "idx"
+                }
+            ],
+            "position": {
+                "bottom": 2312.5499572753906,
+                "height": 225.60000610351562,
+                "left": 3615.61669921875,
+                "right": 3815.61669921875,
+                "top": 2086.949951171875,
+                "width": 200,
+                "x": 3615.61669921875,
+                "y": 2086.949951171875
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_HaplotypeCaller",
+            "tool_state": "{\"bai\": {\"__class__\": \"ConnectedValue\"}, \"bam\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0",
+            "type": "tool",
+            "uuid": "aa0f7d45-7fcd-4091-877d-a6358df04993",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out_vcf",
+                    "uuid": "e5561888-41eb-4af1-a805-74fb43a334eb"
+                },
+                {
+                    "label": null,
+                    "output_name": "out_idx",
+                    "uuid": "07bbe990-f9ce-478f-9e17-443afad6ccb9"
+                }
+            ]
+        },
+        "44": {
+            "annotation": "",
+            "content_id": "gatk4_FilterMutectCalls",
+            "errors": null,
+            "id": 44,
+            "input_connections": {
+                "artifacts": {
+                    "id": 41,
+                    "output_name": "artifacts"
+                },
+                "cont_table": {
+                    "id": 40,
+                    "output_name": "table"
+                },
+                "stats": {
+                    "id": 35,
+                    "output_name": "output_stats"
+                },
+                "tumor_segs": {
+                    "id": 40,
+                    "output_name": "segments"
+                },
+                "vcf": {
+                    "id": 35,
+                    "output_name": "genotypes"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "gatk4_FilterMutectCalls",
+            "outputs": [
+                {
+                    "name": "output",
+                    "type": "vcf"
+                },
+                {
+                    "name": "output_idx",
+                    "type": "idx"
+                },
+                {
+                    "name": "output_stats",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1340.61669921875,
+                "height": 418.4000244140625,
+                "left": 3970.38330078125,
+                "right": 4170.38330078125,
+                "top": 922.2166748046875,
+                "width": 200,
+                "x": 3970.38330078125,
+                "y": 922.2166748046875
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_FilterMutectCalls",
+            "tool_state": "{\"artifacts\": {\"__class__\": \"ConnectedValue\"}, \"cont_table\": {\"__class__\": \"ConnectedValue\"}, \"orientation_artifacts\": {\"__class__\": \"ConnectedValue\"}, \"ref\": {\"__class__\": \"RuntimeValue\"}, \"stats\": {\"__class__\": \"ConnectedValue\"}, \"tumor_segs\": {\"__class__\": \"ConnectedValue\"}, \"vcf\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0a",
+            "type": "tool",
+            "uuid": "2d195c12-5065-44cc-93ec-d900b3e191c6",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "output",
+                    "uuid": "41f0cb66-05ba-4bd5-a0fc-09b863f3ea37"
+                },
+                {
+                    "label": null,
+                    "output_name": "output_idx",
+                    "uuid": "a30d1a11-54ab-4bd4-93f6-27fec04359f1"
+                },
+                {
+                    "label": null,
+                    "output_name": "output_stats",
+                    "uuid": "6b7b53af-a8e6-4e65-be17-3d6c34d2cb0a"
+                }
+            ]
+        },
+        "45": {
+            "annotation": "",
+            "content_id": "scripts_tpm_calc",
+            "errors": null,
+            "id": 45,
+            "input_connections": {
+                "cnt": {
+                    "id": 42,
+                    "output_name": "out_cnt"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_tpm_calc",
+            "outputs": [
+                {
+                    "name": "out_cnt",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 2106.250045776367,
+                "height": 93.19999694824219,
+                "left": 3866,
+                "right": 4066,
+                "top": 2013.050048828125,
+                "width": 200,
+                "x": 3866,
+                "y": 2013.050048828125
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_tpm_calc",
+            "tool_state": "{\"cnt\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0a",
+            "type": "tool",
+            "uuid": "bb35f2e5-1150-49ab-8080-8de8170ee140",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out_cnt",
+                    "uuid": "3f48dd8a-2d61-4c54-8b82-bb137fec01d8"
+                }
+            ]
+        },
+        "46": {
+            "annotation": "",
+            "content_id": "gatk4_VariantFiltration",
+            "errors": null,
+            "id": 46,
+            "input_connections": {
+                "vcf": {
+                    "id": 43,
+                    "output_name": "out_vcf"
+                }
+            },
+            "inputs": [],
+            "label": "gatk4_VariantFiltration tumor transcriptome",
+            "name": "gatk4_VariantFiltration",
+            "outputs": [
+                {
+                    "name": "out_vcf",
+                    "type": "vcf"
+                },
+                {
+                    "name": "out_idx",
+                    "type": "idx"
+                }
+            ],
+            "position": {
+                "bottom": 2341.683395385742,
+                "height": 205.1999969482422,
+                "left": 3868.333251953125,
+                "right": 4068.333251953125,
+                "top": 2136.4833984375,
+                "width": 200,
+                "x": 3868.333251953125,
+                "y": 2136.4833984375
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_VariantFiltration",
+            "tool_state": "{\"filtered_vcf\": \"\", \"ref\": {\"__class__\": \"RuntimeValue\"}, \"vcf\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0",
+            "type": "tool",
+            "uuid": "38dfcf2a-3267-4f62-88ee-eb3703d06def",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out_vcf",
+                    "uuid": "6951ab2f-ffac-43f2-882e-e70267b1059c"
+                },
+                {
+                    "label": null,
+                    "output_name": "out_idx",
+                    "uuid": "ce6350c0-6103-4726-bb77-def7baddbfc6"
+                }
+            ]
+        },
+        "47": {
+            "annotation": "",
+            "content_id": "gatk4_Funcotator",
+            "errors": null,
+            "id": 47,
+            "input_connections": {
+                "vcf": {
+                    "id": 44,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "gatk4_Funcotator",
+            "outputs": [
+                {
+                    "name": "func_vcf",
+                    "type": "vcf"
+                },
+                {
+                    "name": "output_idx",
+                    "type": "idx"
+                }
+            ],
+            "position": {
+                "bottom": 1291.800033569336,
+                "height": 164.40000915527344,
+                "left": 4234.83349609375,
+                "right": 4434.83349609375,
+                "top": 1127.4000244140625,
+                "width": 200,
+                "x": 4234.83349609375,
+                "y": 1127.4000244140625
+            },
+            "post_job_actions": {},
+            "tool_id": "gatk4_Funcotator",
+            "tool_state": "{\"vcf\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.1.3.0",
+            "type": "tool",
+            "uuid": "adb9ff5d-baf0-4317-b1e5-a90fe4d54122",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "func_vcf",
+                    "uuid": "78cbcd37-59e4-4146-bff9-df5e0148b0f9"
+                },
+                {
+                    "label": null,
+                    "output_name": "output_idx",
+                    "uuid": "174b1d90-8679-4313-a957-4bd54f204a6c"
+                }
+            ]
+        },
+        "48": {
+            "annotation": "expression level estimation",
+            "content_id": "scripts_renameEnsemblToCommon",
+            "errors": null,
+            "id": 48,
+            "input_connections": {
+                "getmm": {
+                    "id": 45,
+                    "output_name": "out_cnt"
+                },
+                "sample": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": "RenameEnsembleToCommon  tumor transcriptome",
+            "name": "scripts_renameEnsemblToCommon",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 2168.6666107177734,
+                "height": 164.40000915527344,
+                "left": 4109.16650390625,
+                "right": 4309.16650390625,
+                "top": 2004.2666015625,
+                "width": 200,
+                "x": 4109.16650390625,
+                "y": 2004.2666015625
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_renameEnsemblToCommon",
+            "tool_state": "{\"getmm\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0a",
+            "type": "tool",
+            "uuid": "d73a125e-1f50-45aa-80ae-81ce4ba70dc5",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "5409aaee-3aed-49dc-bea0-6a9a55255f24"
+                }
+            ]
+        },
+        "49": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.30.0",
+            "errors": null,
+            "id": 49,
+            "input_connections": {
+                "inputA": {
+                    "id": 47,
+                    "output_name": "func_vcf"
+                },
+                "reduce_or_iterate|inputB": {
+                    "id": 46,
+                    "output_name": "out_vcf"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "bedtools Intersect intervals",
+            "outputs": [
+                {
+                    "name": "output",
+                    "type": "input"
+                }
+            ],
+            "position": {
+                "bottom": 1265.5833740234375,
+                "height": 144,
+                "left": 4512.86669921875,
+                "right": 4712.86669921875,
+                "top": 1121.5833740234375,
+                "width": 200,
+                "x": 4512.86669921875,
+                "y": 1121.5833740234375
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.30.0",
+            "tool_shed_repository": {
+                "changeset_revision": "fe5b4cb8356c",
+                "name": "bedtools",
+                "owner": "iuc",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"bed\": \"false\", \"count\": \"false\", \"fraction_cond\": {\"fraction_select\": \"default\", \"__current_case__\": 0}, \"header\": \"true\", \"inputA\": {\"__class__\": \"ConnectedValue\"}, \"invert\": \"false\", \"once\": \"false\", \"overlap_mode\": [\"-wa\"], \"reduce_or_iterate\": {\"reduce_or_iterate_selector\": \"iterate\", \"__current_case__\": 0, \"inputB\": {\"__class__\": \"ConnectedValue\"}}, \"sorted\": \"false\", \"split\": \"false\", \"strand\": \"\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "2.30.0",
+            "type": "tool",
+            "uuid": "7e8adc4e-4293-4cbd-b3a9-49035d837fe3",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "output",
+                    "uuid": "f6bddc58-1423-4383-be8d-4b6b31b50998"
+                }
+            ]
+        },
+        "50": {
+            "annotation": "",
+            "content_id": "scripts_deconvolution",
+            "errors": null,
+            "id": 50,
+            "input_connections": {
+                "gene_expr": {
+                    "id": 48,
+                    "output_name": "out"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_deconvolution",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "txt"
+                }
+            ],
+            "position": {
+                "bottom": 2219.5,
+                "height": 134,
+                "left": 4354.4501953125,
+                "right": 4554.4501953125,
+                "top": 2085.5,
+                "width": 200,
+                "x": 4354.4501953125,
+                "y": 2085.5
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_deconvolution",
+            "tool_state": "{\"gene_expr\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0a",
+            "type": "tool",
+            "uuid": "4a565527-ea9b-4c3a-aee7-39d5328a35b0",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "9c68e7cc-d300-495a-87ee-cc3a342aea55"
+                }
+            ]
+        },
+        "51": {
+            "annotation": "",
+            "content_id": "scripts_isovar",
+            "errors": null,
+            "id": 51,
+            "input_connections": {
+                "bam": {
+                    "id": 26,
+                    "output_name": "outFile"
+                },
+                "vcf": {
+                    "id": 49,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_isovar",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "csv"
+                }
+            ],
+            "position": {
+                "bottom": 1186.5166931152344,
+                "height": 164.39999389648438,
+                "left": 4789.5498046875,
+                "right": 4989.5498046875,
+                "top": 1022.11669921875,
+                "width": 200,
+                "x": 4789.5498046875,
+                "y": 1022.11669921875
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_isovar",
+            "tool_state": "{\"bai\": {\"__class__\": \"ConnectedValue\"}, \"bam\": {\"__class__\": \"ConnectedValue\"}, \"vcf\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0",
+            "type": "tool",
+            "uuid": "23b15e1f-c23b-4967-8ca3-9628397894ba",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "3536fa41-b052-4755-a9c2-14e94fb39b52"
+                }
+            ]
+        },
+        "52": {
+            "annotation": "",
+            "content_id": "scripts_primers",
+            "errors": null,
+            "id": 52,
+            "input_connections": {
+                "sample": {
+                    "id": 0,
+                    "output_name": "output"
+                },
+                "vcf": {
+                    "id": 49,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_primers",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1325.766616821289,
+                "height": 123.59999084472656,
+                "left": 4793.36669921875,
+                "right": 4993.36669921875,
+                "top": 1202.1666259765625,
+                "width": 200,
+                "x": 4793.36669921875,
+                "y": 1202.1666259765625
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_primers",
+            "tool_state": "{\"ref\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"vcf\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0a",
+            "type": "tool",
+            "uuid": "ffce2ba7-7fc9-4486-8f6e-65aa9b56e881",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "e3c22435-9262-4eb4-9c80-df6de57f3d21"
+                }
+            ]
+        },
+        "53": {
+            "annotation": "",
+            "content_id": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/4.3+T.galaxy1",
+            "errors": null,
+            "id": 53,
+            "input_connections": {
+                "input": {
+                    "id": 49,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [
+                {
+                    "description": "runtime parameter for tool SnpEff eff:",
+                    "name": "intervals"
+                },
+                {
+                    "description": "runtime parameter for tool SnpEff eff:",
+                    "name": "transcripts"
+                }
+            ],
+            "label": null,
+            "name": "SnpEff eff:",
+            "outputs": [
+                {
+                    "name": "snpeff_output",
+                    "type": "vcf"
+                },
+                {
+                    "name": "statsFile",
+                    "type": "html"
+                }
+            ],
+            "position": {
+                "bottom": 1630.8499755859375,
+                "height": 286.4000244140625,
+                "left": 4789.83349609375,
+                "right": 4989.83349609375,
+                "top": 1344.449951171875,
+                "width": 200,
+                "x": 4789.83349609375,
+                "y": 1344.449951171875
+            },
+            "post_job_actions": {},
+            "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/4.3+T.galaxy1",
+            "tool_shed_repository": {
+                "changeset_revision": "74aebe30fb52",
+                "name": "snpeff",
+                "owner": "iuc",
+                "tool_shed": "toolshed.g2.bx.psu.edu"
+            },
+            "tool_state": "{\"annotations\": null, \"chr\": \"\", \"csvStats\": \"false\", \"filter\": {\"specificEffects\": \"no\", \"__current_case__\": 0}, \"filterOut\": null, \"generate_stats\": \"true\", \"input\": {\"__class__\": \"ConnectedValue\"}, \"inputFormat\": \"vcf\", \"intervals\": {\"__class__\": \"RuntimeValue\"}, \"noLog\": \"true\", \"offset\": \"default\", \"outputConditional\": {\"outputFormat\": \"vcf\", \"__current_case__\": 0}, \"snpDb\": {\"genomeSrc\": \"cached\", \"__current_case__\": 0, \"genomeVersion\": \"GRCh38.86\", \"reg_section\": {\"regulation\": null}}, \"spliceRegion\": {\"setSpliceRegions\": \"no\", \"__current_case__\": 0}, \"spliceSiteSize\": \"2\", \"transcripts\": {\"__class__\": \"RuntimeValue\"}, \"udLength\": \"5000\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "4.3+T.galaxy1",
+            "type": "tool",
+            "uuid": "98d70678-9bc7-40f2-aac5-e48300cd7e37",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "snpeff_output",
+                    "uuid": "469d2735-a1b3-43e7-b360-e3c3c0964795"
+                },
+                {
+                    "label": "SnpEff eff: on input dataset(s) - HTML stats",
+                    "output_name": "statsFile",
+                    "uuid": "fadb4789-374e-4bbb-8b3e-7292cd23b0f7"
+                }
+            ]
+        },
+        "54": {
+            "annotation": "Extract peptides in proximity of mutations",
+            "content_id": "scripts_extract_peptides",
+            "errors": null,
+            "id": 54,
+            "input_connections": {
+                "csv": {
+                    "id": 51,
+                    "output_name": "out"
+                },
+                "expr": {
+                    "id": 48,
+                    "output_name": "out"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_extract_peptides",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1246.25,
+                "height": 144,
+                "left": 5050.68310546875,
+                "right": 5250.68310546875,
+                "top": 1102.25,
+                "width": 200,
+                "x": 5050.68310546875,
+                "y": 1102.25
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_extract_peptides",
+            "tool_state": "{\"csv\": {\"__class__\": \"ConnectedValue\"}, \"expr\": {\"__class__\": \"ConnectedValue\"}, \"flanking_size\": \"11\", \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0a",
+            "type": "tool",
+            "uuid": "7d0ec7d4-8f80-4142-9c7d-25a81e6d91ec",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "1db06e50-204f-43db-983e-d166186b517e"
+                }
+            ]
+        },
+        "55": {
+            "annotation": "",
+            "content_id": "scripts_mbae_predict",
+            "errors": null,
+            "id": 55,
+            "input_connections": {
+                "opt": {
+                    "id": 11,
+                    "output_name": "out"
+                },
+                "peptides": {
+                    "id": 54,
+                    "output_name": "out"
+                },
+                "sample": {
+                    "id": 0,
+                    "output_name": "output"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_mbae_predict",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "tsv"
+                },
+                {
+                    "name": "short",
+                    "type": "tsv"
+                },
+                {
+                    "name": "best",
+                    "type": "tsv"
+                }
+            ],
+            "position": {
+                "bottom": 1500.4666137695312,
+                "height": 337.20001220703125,
+                "left": 5298.93310546875,
+                "right": 5498.93310546875,
+                "top": 1163.2666015625,
+                "width": 200,
+                "x": 5298.93310546875,
+                "y": 1163.2666015625
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_mbae_predict",
+            "tool_state": "{\"opt\": {\"__class__\": \"ConnectedValue\"}, \"peptides\": {\"__class__\": \"ConnectedValue\"}, \"sample\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0",
+            "type": "tool",
+            "uuid": "ece107e6-13a5-4874-a4a1-505ee33f1f53",
+            "workflow_outputs": [
+                {
+                    "label": "mbae: long table of predicted affinities",
+                    "output_name": "out",
+                    "uuid": "87359acf-9b2d-49ef-b999-ad0ac581a091"
+                },
+                {
+                    "label": "mbae: summary predicted affinities over all MHC alleles",
+                    "output_name": "short",
+                    "uuid": "19ef518e-6a2b-481d-9ef9-94d10c361ee7"
+                },
+                {
+                    "label": "mbae: best peptides over each mutation",
+                    "output_name": "best",
+                    "uuid": "2fefeff8-ff42-46a0-a988-fb748e677310"
+                }
+            ]
+        },
+        "56": {
+            "annotation": "",
+            "content_id": "scripts_zip_results",
+            "errors": null,
+            "id": 56,
+            "input_connections": {
+                "deconv": {
+                    "id": 50,
+                    "output_name": "out"
+                },
+                "fusion": {
+                    "id": 20,
+                    "output_name": "out"
+                },
+                "het": {
+                    "id": 34,
+                    "output_name": "out"
+                },
+                "het_tgz": {
+                    "id": 34,
+                    "output_name": "archive_out"
+                },
+                "mbae_best": {
+                    "id": 55,
+                    "output_name": "best"
+                },
+                "mbae_long": {
+                    "id": 55,
+                    "output_name": "out"
+                },
+                "mbae_short": {
+                    "id": 55,
+                    "output_name": "short"
+                },
+                "name": {
+                    "id": 0,
+                    "output_name": "output"
+                },
+                "optitype": {
+                    "id": 11,
+                    "output_name": "out"
+                },
+                "optitype_pdf": {
+                    "id": 11,
+                    "output_name": "pdfout"
+                },
+                "peptides": {
+                    "id": 54,
+                    "output_name": "out"
+                },
+                "primers": {
+                    "id": 52,
+                    "output_name": "out"
+                },
+                "snpeff": {
+                    "id": 53,
+                    "output_name": "snpeff_output"
+                },
+                "snpeff_html": {
+                    "id": 53,
+                    "output_name": "statsFile"
+                },
+                "vcf": {
+                    "id": 47,
+                    "output_name": "func_vcf"
+                }
+            },
+            "inputs": [],
+            "label": null,
+            "name": "scripts_zip_results",
+            "outputs": [
+                {
+                    "name": "out",
+                    "type": "tgz"
+                }
+            ],
+            "position": {
+                "bottom": 1755.4000244140625,
+                "height": 661.5999755859375,
+                "left": 5764.0498046875,
+                "right": 5964.0498046875,
+                "top": 1093.800048828125,
+                "width": 200,
+                "x": 5764.0498046875,
+                "y": 1093.800048828125
+            },
+            "post_job_actions": {},
+            "tool_id": "scripts_zip_results",
+            "tool_state": "{\"deconv\": {\"__class__\": \"ConnectedValue\"}, \"dna_normal_bam\": {\"__class__\": \"RuntimeValue\"}, \"dna_tumor_bam\": {\"__class__\": \"RuntimeValue\"}, \"expression\": {\"__class__\": \"ConnectedValue\"}, \"fusion\": {\"__class__\": \"ConnectedValue\"}, \"het\": {\"__class__\": \"ConnectedValue\"}, \"het_tgz\": {\"__class__\": \"ConnectedValue\"}, \"mbae_best\": {\"__class__\": \"ConnectedValue\"}, \"mbae_long\": {\"__class__\": \"ConnectedValue\"}, \"mbae_short\": {\"__class__\": \"ConnectedValue\"}, \"name\": {\"__class__\": \"ConnectedValue\"}, \"optitype\": {\"__class__\": \"ConnectedValue\"}, \"optitype_pdf\": {\"__class__\": \"ConnectedValue\"}, \"peptides\": {\"__class__\": \"ConnectedValue\"}, \"primers\": {\"__class__\": \"ConnectedValue\"}, \"rna_bam\": {\"__class__\": \"RuntimeValue\"}, \"snpeff\": {\"__class__\": \"ConnectedValue\"}, \"snpeff_html\": {\"__class__\": \"ConnectedValue\"}, \"vcf\": {\"__class__\": \"ConnectedValue\"}, \"__page__\": null, \"__rerun_remap_job_id__\": null}",
+            "tool_version": "1.0a",
+            "type": "tool",
+            "uuid": "cff2c5b9-c166-4bc3-a5e9-95d3d3b80dd5",
+            "workflow_outputs": [
+                {
+                    "label": null,
+                    "output_name": "out",
+                    "uuid": "7e7eccc2-c2f0-45e6-97b4-f23cb84db899"
+                }
+            ]
+        }
+    },
+    "tags": [],
+    "uuid": "67ae3499-b883-4a32-b470-6f62fb8fbda7",
+    "version": 6
+}
